@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FarmPal</string>
+    <string name="title_activity_main">FarmPal</string>
+    <string name="package_name">com.farmpal.app</string>
+    <string name="custom_url_scheme">com.farmpal.app</string>
+</resources>
